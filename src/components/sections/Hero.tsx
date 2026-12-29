@@ -231,7 +231,7 @@ export default function Hero() {
 
             {/* Stats strip */}
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-text-secondary font-mono">
-              <span><strong className="text-white">54</strong> MCP Tools</span>
+              <span><strong className="text-white">10</strong> Core MCP Tools</span>
               <span className="text-white/20">&middot;</span>
               <span><strong className="text-white">23</strong> Languages</span>
               <span className="text-white/20">&middot;</span>

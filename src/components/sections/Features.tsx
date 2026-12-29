@@ -82,7 +82,7 @@ const FEATURES: FeatureConfig[] = [
   },
   {
     title: "MCP Integration",
-    description: "54 tools for AI agents, with one-command setup for 11 editors and agents. Claude Code, Cursor, Copilot, Gemini, and more via Model Context Protocol.",
+    description: "Ten tools named after the questions agents ask: how does X work, who calls it, what breaks if I change it? One-command setup for Claude Code, Cursor, Copilot, Gemini, and more via Model Context Protocol.",
     icon: Plug,
     animation: MCPIntegrationCard,
     size: "medium",
@@ -213,7 +213,7 @@ const FEATURES: FeatureConfig[] = [
   },
   {
     title: "Always up to date",
-    description: "Git hooks auto-update on every commit. Graph diff tracks what changed. Your understanding stays current.",
+    description: "The index follows edits and commits by itself, and a new git worktree takes it over within seconds. Graph diff tracks what changed.",
     icon: RefreshCw,
     animation: LiveSyncCard,
     size: "small",

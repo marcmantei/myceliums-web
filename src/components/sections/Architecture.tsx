@@ -20,7 +20,7 @@ const PIPELINE = [
   { icon: BarChart3, label: "Communities", tech: "Leiden", detail: "Architecture clusters" },
   { icon: Search, label: "Search Index", tech: "BM25 + Vectors", detail: "Hybrid retrieval" },
   { icon: Cpu, label: "Process Trace", tech: "Entry→Exit", detail: "Execution flows" },
-  { icon: Bot, label: "AI Agents", tech: "MCP / CLI", detail: "54 tools exposed" },
+  { icon: Bot, label: "AI Agents", tech: "MCP / CLI", detail: "10 core tools, more by toolset" },
 ];
 
 const CRATES = [

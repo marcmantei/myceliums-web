@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Myceliums: Code Intelligence Infrastructure for AI Agents",
   description:
-    "Understand any codebase in minutes. Myceliums builds a knowledge graph from code, documents, and notebooks across 23 languages with impact detection, architectural intelligence, and 54 AI agent tools.",
+    "Understand any codebase in minutes. Myceliums builds a knowledge graph from code, documents, and notebooks across 23 languages with impact detection, architectural intelligence, and an MCP server for AI agents.",
   keywords: [
     "code intelligence",
     "code knowledge graph",

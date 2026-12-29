@@ -400,7 +400,7 @@ export default function ProblemSolution() {
         <div className="mb-8 flex justify-center">
           <div className="inline-flex items-center gap-3 px-6 py-3 rounded-xl border border-accent/20 bg-accent/[0.04]">
             <span className="text-sm font-mono text-accent">
-              {"// myc watch . \u2014 live file watcher"}
+              {"// myc analyze . --watch \u2014 live file watcher"}
             </span>
             <span className="text-xs font-mono text-white/30 border-l border-white/10 pl-3">
               no LLM &middot; AST only

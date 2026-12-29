@@ -65,7 +65,7 @@ $ myc search "handleAuth"
   2. authMiddleware (Function) — middleware.ts:31 [0.87]`;
 
 const EDITORS = [
-  { name: "Claude Code", detail: "MCP + hooks (auto-index on commit)" },
+  { name: "Claude Code", detail: "MCP + hooks" },
   { name: "Cursor", detail: "MCP server" },
   { name: "VS Code", detail: "MCP via Copilot" },
   { name: "Windsurf", detail: "MCP server" },
@@ -126,7 +126,7 @@ export default function GetStarted() {
             <span className="inline-flex w-10 h-10 rounded-full bg-accent/15 text-accent text-lg items-center justify-center font-mono mb-4">1</span>
             <h3 className="text-lg font-bold text-white mb-2">Install</h3>
             <p className="text-sm text-white/50 mb-4">
-              One command. Works on Mac, Linux, and Windows. Also available via Homebrew and Docker.
+              One command. Works on Mac, Linux, and Windows. Also available via Homebrew.
             </p>
             <div className="flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-white/[0.04] border border-white/[0.06] font-mono text-sm text-success">
               <span>$ {INSTALL_CMD}</span>
@@ -228,7 +228,7 @@ export default function GetStarted() {
           </div>
           <p className="mt-3 text-xs text-text-tertiary">
             <code className="text-accent/60">myc setup</code> auto-detects which editors are installed and configures each one.
-            Claude Code gets extra hooks for auto-indexing on every commit.
+            The index then follows your edits and commits by itself.
           </p>
         </div>
 
