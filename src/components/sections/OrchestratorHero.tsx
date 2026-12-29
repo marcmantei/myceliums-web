@@ -10,10 +10,10 @@ import GlassCard from "@/components/ui/glass-card";
 gsap.registerPlugin(ScrollTrigger);
 
 const AGENTS = [
-  { name: "Refactor Agent", task: "Restructuring auth module", tools: "symbol_context, detect_impact", status: "active" },
-  { name: "Test Agent", task: "Generating tests for payments", tools: "get_processes, context_search", status: "active" },
-  { name: "Review Agent", task: "Reviewing PR #247", tools: "detect_impact, cypher_query", status: "active" },
-  { name: "Docs Agent", task: "Updating API documentation", tools: "search_documents, hybrid_search", status: "queued" },
+  { name: "Refactor Agent", task: "Restructuring auth module", tools: "explain_symbol, impact_of_change", status: "active" },
+  { name: "Test Agent", task: "Generating tests for payments", tools: "find_callers, search_code", status: "active" },
+  { name: "Review Agent", task: "Reviewing PR #247", tools: "impact_of_change, trace_flow", status: "active" },
+  { name: "Docs Agent", task: "Updating API documentation", tools: "explore_code, search_code", status: "queued" },
 ];
 
 function OrchestratorAnimation() {

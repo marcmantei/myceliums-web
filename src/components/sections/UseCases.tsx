@@ -38,8 +38,8 @@ const USE_CASES = [
     description:
       "Token-optimized context gives AI agents structural summaries of a diff (changed signatures, callers, callees) instead of raw files.",
     // There is no `myc review` command: review context is the MCP tool
-    // get_review_context, served by `myc mcp`.
-    command: "myc mcp  # MCP tool: get_review_context",
+    // get_review_context, served by `myc mcp --toolsets review`.
+    command: "myc mcp --toolsets review  # MCP tool: get_review_context",
   },
   {
     icon: BookOpen,

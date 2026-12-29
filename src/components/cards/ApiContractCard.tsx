@@ -4,7 +4,7 @@ import TerminalFrame from "@/components/ui/terminal-frame";
 
 export default function ApiContractCard() {
   return (
-    <TerminalFrame title="myc contracts" variant="success">
+    <TerminalFrame title="get_contracts (MCP tool)" variant="success">
       <div className="space-y-2 text-[11px]">
         <div className="text-emerald-400">
           Detected 1 OpenAPI spec, 12 endpoints
